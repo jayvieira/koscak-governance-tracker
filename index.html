@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Koscak governance tracker</title>
+<meta name="claude:search" content="A compliance tracker for one Canadian public company. It calculates filing deadlines from the company's year-end and issuer status, links each filing to the filed document or a form to complete, and keeps the capital table, committees, minutes, insider holdings with expiry dates, duties and policies. White panels with a dark green side menu. Also called a corporate governance dashboard, filing calendar or entity management tool.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f1f4f3;--ink:#14231e;--soft:#52635d;--g:#0f4d40;--d:#0d362d;--line:#dce4e1;--due:#a34507;--duebg:#fbe9db;--ok:#e4efeb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Libre Franklin',system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.02em;margin:0}h2{font-size:21px;line-height:1.25;margin:0}.panel>h2:has(+.f),.panel>.row:has(+.f){margin-bottom:14px}h3{font-size:16px;margin:0}
+p{margin:0}a{color:var(--g)}.soft{color:var(--soft)}.sm{font-size:14px}
+button,.btn{font:inherit;font-weight:600;min-height:44px;padding:9px 16px;border-radius:6px;border:1px solid #9db3ab;background:#fff;color:var(--d);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.pri{background:var(--g);border-color:var(--g);color:#fff}button:hover,.btn:hover{border-color:var(--d)}.pri:hover{background:var(--d)}
+.plain{border-color:transparent;background:none;text-decoration:underline}
+:focus-visible{outline:3px solid #e08a3c;outline-offset:2px}
+input,select,textarea{font:inherit;width:100%;min-height:44px;padding:9px 11px;border:1px solid #8ea39c;border-radius:6px;background:#fff;color:var(--ink)}
+input[type=checkbox]{width:22px;min-height:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--g)}
+.panel{background:#fff;border-radius:10px;padding:24px 26px}.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}.sp{justify-content:space-between}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#app{display:flex;min-height:100vh}
+#nav{flex:0 0 236px;background:var(--d);color:#fff;padding:26px 16px;display:flex;flex-direction:column;gap:4px}
+#nav b{font-size:25px;padding:0 12px 4px}
+#nav a{color:#d5e3de;text-decoration:none;padding:11px 12px;border-radius:6px}#nav a:hover{background:#1b4a3f}
+#nav a[aria-current]{background:var(--ok);color:var(--d);font-weight:600}
+#cname{font-size:14px;line-height:1.35;color:#b7cdc5;padding:0 12px 18px}
+#local{margin-top:auto;padding:24px 12px 0;display:grid;gap:8px;font-size:14px;color:#b7cdc5}#restore{position:absolute;width:1px;min-height:0;height:1px;padding:0;opacity:0}#restore:focus-visible+*,label:has(+#restore:focus-visible){outline:3px solid #e08a3c}#note:empty{display:none}
+#main{flex:1;padding:32px clamp(16px,3vw,40px) 56px;display:flex;flex-direction:column;gap:26px;max-width:1240px}
+@media(max-width:800px){#app{display:block}#nav{flex-direction:row;flex-wrap:wrap;padding:14px 16px;align-items:center}#nav b{padding:0 8px 0 0;width:100%}#cname{width:100%;padding:0 0 6px}#local{width:100%;margin:0;padding:6px 0 0;display:flex;flex-wrap:wrap;align-items:center}#local p{width:100%}#nav a{padding:10px}#main{padding-top:24px}h1{font-size:28px}.panel{padding:20px 16px}}
+</style>
+<div id="app">
+<nav id="nav" aria-label="Main">
+<b>Koscak</b><span id="cname"></span>
+<a href="#company">Company</a><a href="#people">Directors and officers</a><a href="#forms">Forms</a>
+<div id="local"><p>Records are kept only in this browser.</p><button id="backup">Download backup</button><label class="btn" for="restore">Restore backup</label><input id="restore" type="file" accept="application/json,.json"><p id="note" role="status"></p></div>
+</nav>
+<main id="main"><p role="status">Loading your company…</p></main>
+</div>
+<style>
+.hero{background:var(--g);color:#fff;border-radius:10px;padding:26px 28px}.hero h2{font-size:26px;margin:4px 0 6px}.hero .soft{color:#cfe1db}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}.chips button[aria-pressed=true]{background:var(--d);color:#fff;border-color:var(--d)}
+.f{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:6px 20px;padding:16px 0;border-top:1px solid var(--line);align-items:start}
+.f .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}.f .late{color:var(--due)}
+@media(max-width:760px){.f{grid-template-columns:minmax(0,1fr)}.f .acts{justify-content:flex-start}}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-top:1px solid var(--line);font-weight:400}thead th{border:0;font-size:14px;color:var(--soft);padding-top:0}
+@media(max-width:700px){table,tbody,tr,td,tbody th{display:block}thead{display:none}tr{border-top:1px solid var(--line);padding:10px 0}td,tbody th{border:0;padding:3px 0}}
+.n{text-align:right}.late{color:var(--due)}.acts2{display:flex;flex-wrap:wrap;gap:8px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:16px 0 24px}.figs b{display:block;font-size:25px;line-height:1.2}.figs span{font-size:14px;color:var(--soft)}
+.lab tr:not(.first) th:empty{border-top-color:transparent}
+@media(max-width:700px){.lab td.n{text-align:left}.lab td[data-l]::before{content:attr(data-l) ": ";color:var(--soft)}.lab th:empty{display:none}}
+.trade{border-radius:10px;padding:20px 26px;background:var(--ok)}.trade.no{background:var(--duebg);color:#5e2805}
+dialog{border:0;border-radius:12px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100vh - 32px);color:var(--ink)}dialog::backdrop{background:rgba(13,54,45,.55)}
+.dlg{padding:26px 28px;display:grid;gap:18px}.dlg section{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:10px}
+.fl{display:grid;gap:5px}.fl>span{font-weight:600}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:8px 0}.links{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+#msg{position:fixed;inset:auto auto 20px 50%;margin:0;border:0;transform:translateX(-50%);background:var(--d);color:#fff;padding:12px 20px;border-radius:8px;max-width:90vw;z-index:9}#msg:empty{display:none}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div class="dlg" id="dbody"></div></dialog>
+<div id="msg" role="status" popover="manual"></div>
+<script src="standalone.js"></script>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

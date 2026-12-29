@@ -1,0 +1,520 @@
+{
+ "companies": {
+  "halden": {
+   "name": "Halden Ridge Resources Inc.",
+   "act": "OBCA",
+   "exchange": "TSX",
+   "status": "nonventure",
+   "ye": 12,
+   "last": "2026-06-18",
+   "meeting": "2027-06-10",
+   "anniv": "",
+   "from": "2026-11-01",
+   "semi": false,
+   "trading": "closed",
+   "why": "The Alder Lake talks are not public. Do not trade.",
+   "sample": true
+  }
+ },
+ "events": {
+  "evplace": {
+   "company": "halden",
+   "type": "placement",
+   "date": "2026-12-21",
+   "note": "Private placement of common shares",
+   "joined": false
+  },
+  "evtam": {
+   "company": "halden",
+   "type": "acquisition",
+   "date": "2026-11-20",
+   "note": "Tamarack Aggregates Ltd",
+   "joined": false
+  },
+  "evunits": {
+   "company": "halden",
+   "type": "trade",
+   "date": "2026-12-24",
+   "note": "Share units settled for Elena Marsh",
+   "person": "elena",
+   "joined": false
+  }
+ },
+ "records": {
+  "halden~interim~2026-09-30": {
+   "company": "halden",
+   "filed": "2026-11-12",
+   "blob": "files/third-quarter-report.pdf",
+   "fileName": "Sample third-quarter report.pdf",
+   "url": ""
+  }
+ },
+ "people": {
+  "elena": {
+   "company": "halden",
+   "name": "Elena Marsh",
+   "role": "director",
+   "title": "Independent director",
+   "done": {},
+   "sample": true,
+   "acks": {
+    "polcode": "2026-06-18",
+    "poltrading": "2026-06-18"
+   }
+  },
+  "daniel": {
+   "company": "halden",
+   "name": "Daniel Roth",
+   "role": "officer",
+   "title": "Chief financial officer",
+   "done": {},
+   "sample": true
+  },
+  "martin": {
+   "company": "halden",
+   "name": "Martin Achter",
+   "role": "director",
+   "title": "Chair of the board",
+   "done": {},
+   "sample": true
+  },
+  "helen": {
+   "company": "halden",
+   "name": "Helen Tsang",
+   "role": "director",
+   "title": "Independent director",
+   "done": {},
+   "sample": true
+  },
+  "joan": {
+   "company": "halden",
+   "name": "Joan Pellier",
+   "role": "both",
+   "title": "President and chief executive officer",
+   "done": {},
+   "sample": true
+  },
+  "tomas": {
+   "company": "halden",
+   "name": "Tomas Weir",
+   "role": "officer",
+   "title": "Corporate secretary",
+   "done": {},
+   "sample": true
+  }
+ },
+ "deals": {
+  "alder": {
+   "company": "halden",
+   "name": "Alder Lake option agreement",
+   "stage": "Negotiating",
+   "next": "Collect conflict disclosures, then board approval",
+   "date": "2027-01-14"
+  },
+  "credit": {
+   "company": "halden",
+   "name": "Credit facility amendment",
+   "stage": "Due diligence",
+   "next": "Confirm covenants against the year-end forecast",
+   "date": ""
+  }
+ },
+ "drafts": {},
+ "policies": {
+  "polrelated": {
+   "company": "halden",
+   "order": 0,
+   "name": "Related party transactions",
+   "owner": "Audit committee",
+   "points": [
+    "The audit committee must approve or ratify any deal between the company and a related party.",
+    "Related parties include directors, senior officers, control persons and holders of more than 10% of the votes.",
+    "The committee weighs whether the terms match an arm’s-length deal and how large the related party’s interest is.",
+    "You cannot take part in approving a deal in which you are the related party.",
+    "Some ordinary-course deals are pre-approved, such as where related parties together hold 5% or less of the other company.",
+    "Every related party deal is reported to the board and disclosed as the rules require."
+   ],
+   "approved": "2026-03-24",
+   "review": "2027-03-24",
+   "url": "",
+   "blob": "files/related-party-transactions.pdf",
+   "fileName": "Related party transactions.pdf",
+   "ack": true
+  },
+  "poltrading": {
+   "company": "halden",
+   "order": 1,
+   "name": "Confidentiality and trading",
+   "owner": "Corporate secretary",
+   "points": [
+    "Do not discuss undisclosed material information outside the company. Inside it, share only with those who need to know.",
+    "Speak to the chief executive officer or corporate secretary before any trade in company securities.",
+    "Do not trade from the first day of the month after a quarter ends until two days after the financial statements are filed.",
+    "Do not trade for two business days after any other news release.",
+    "Cancel open orders as soon as you learn undisclosed material information, or before a blackout begins.",
+    "Only designated spokespersons answer the media, analysts and shareholders.",
+    "File insider reports on SEDI within 5 days of a change and copy the corporate secretary."
+   ],
+   "approved": "2026-11-10",
+   "review": "2027-11-10",
+   "url": "",
+   "blob": "files/confidentiality-and-trading.pdf",
+   "fileName": "Confidentiality and trading.pdf",
+   "ack": true
+  },
+  "polwhistle": {
+   "company": "halden",
+   "order": 2,
+   "name": "Whistleblower",
+   "owner": "Audit committee chair",
+   "points": [
+    "Report accounting, audit, fraud or serious misconduct concerns to the audit committee chair or the compliance officer.",
+    "Reports can be anonymous and are kept confidential as far as an investigation allows.",
+    "No one who reports in good faith may be punished or harassed for it.",
+    "Named reporters receive an acknowledgement within 10 business days.",
+    "The audit committee hears about reports at least quarterly, and records are kept for at least three years."
+   ],
+   "approved": "2025-12-11",
+   "review": "2026-12-11",
+   "url": "",
+   "blob": "files/whistleblower.pdf",
+   "fileName": "Whistleblower.pdf",
+   "ack": true
+  },
+  "polcode": {
+   "company": "halden",
+   "order": 3,
+   "name": "Code of business conduct and ethics",
+   "owner": "Board of directors",
+   "points": [
+    "Put the company’s interests first. Directors and executive officers disclose possible conflicts to the board.",
+    "Do not work for or hold an interest in a direct competitor, other than under 1% of a public company.",
+    "Do not take business opportunities you find through your position.",
+    "Do not give or accept gifts beyond insignificant value. Bribes and kickbacks are prohibited everywhere.",
+    "Keep records honest and never mislead the auditors.",
+    "Only the board can waive the code for a director or executive officer, and waivers are disclosed as required.",
+    "Certify each year that you have read, understood and followed the code."
+   ],
+   "approved": "2026-03-24",
+   "review": "2027-03-24",
+   "url": "",
+   "blob": "files/code-of-conduct.pdf",
+   "fileName": "Code of business conduct and ethics.pdf",
+   "ack": true
+  }
+ },
+ "capital": {
+  "capcom": {
+   "company": "halden",
+   "kind": "common",
+   "name": "",
+   "qty": 48250000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": "Unlimited number authorized"
+  },
+  "capo1": {
+   "company": "halden",
+   "kind": "option",
+   "name": "2022 stock options",
+   "qty": 900000,
+   "price": 0.85,
+   "issued": "2022-02-12",
+   "expiry": "2027-02-12",
+   "note": ""
+  },
+  "capo2": {
+   "company": "halden",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 1200000,
+   "price": 1.1,
+   "issued": "2024-06-20",
+   "expiry": "2029-06-20",
+   "note": ""
+  },
+  "capw": {
+   "company": "halden",
+   "kind": "warrant",
+   "name": "2026 placement warrants",
+   "qty": 3000000,
+   "price": 1.25,
+   "issued": "2026-12-21",
+   "expiry": "2028-12-21",
+   "note": "Issued with the December 2026 private placement"
+  },
+  "capu": {
+   "company": "halden",
+   "kind": "unit",
+   "name": "Deferred share units",
+   "qty": 400000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  }
+ },
+ "holdings": {
+  "h00": {
+   "company": "halden",
+   "person": "martin",
+   "kind": "common",
+   "name": "",
+   "qty": 620000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h01": {
+   "company": "halden",
+   "person": "martin",
+   "kind": "option",
+   "name": "2022 stock options",
+   "qty": 150000,
+   "price": 0.85,
+   "issued": "",
+   "expiry": "2027-02-12",
+   "note": ""
+  },
+  "h02": {
+   "company": "halden",
+   "person": "martin",
+   "kind": "warrant",
+   "name": "2026 placement warrants",
+   "qty": 100000,
+   "price": 1.25,
+   "issued": "",
+   "expiry": "2028-12-21",
+   "note": ""
+  },
+  "h03": {
+   "company": "halden",
+   "person": "elena",
+   "kind": "common",
+   "name": "",
+   "qty": 45000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h04": {
+   "company": "halden",
+   "person": "elena",
+   "kind": "option",
+   "name": "2022 stock options",
+   "qty": 100000,
+   "price": 0.85,
+   "issued": "",
+   "expiry": "2027-02-12",
+   "note": ""
+  },
+  "h05": {
+   "company": "halden",
+   "person": "elena",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 75000,
+   "price": 1.1,
+   "issued": "",
+   "expiry": "2029-06-20",
+   "note": ""
+  },
+  "h06": {
+   "company": "halden",
+   "person": "helen",
+   "kind": "common",
+   "name": "",
+   "qty": 30000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h07": {
+   "company": "halden",
+   "person": "helen",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 75000,
+   "price": 1.1,
+   "issued": "",
+   "expiry": "2029-06-20",
+   "note": ""
+  },
+  "h08": {
+   "company": "halden",
+   "person": "joan",
+   "kind": "common",
+   "name": "",
+   "qty": 1150000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h09": {
+   "company": "halden",
+   "person": "joan",
+   "kind": "option",
+   "name": "2022 stock options",
+   "qty": 300000,
+   "price": 0.85,
+   "issued": "",
+   "expiry": "2027-02-12",
+   "note": ""
+  },
+  "h10": {
+   "company": "halden",
+   "person": "joan",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 400000,
+   "price": 1.1,
+   "issued": "",
+   "expiry": "2029-06-20",
+   "note": ""
+  },
+  "h11": {
+   "company": "halden",
+   "person": "daniel",
+   "kind": "common",
+   "name": "",
+   "qty": 210000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h12": {
+   "company": "halden",
+   "person": "daniel",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 200000,
+   "price": 1.1,
+   "issued": "",
+   "expiry": "2029-06-20",
+   "note": ""
+  },
+  "h13": {
+   "company": "halden",
+   "person": "daniel",
+   "kind": "unit",
+   "name": "Deferred share units",
+   "qty": 80000,
+   "price": "",
+   "issued": "",
+   "expiry": "",
+   "note": ""
+  },
+  "h14": {
+   "company": "halden",
+   "person": "tomas",
+   "kind": "option",
+   "name": "2024 stock options",
+   "qty": 50000,
+   "price": 1.1,
+   "issued": "",
+   "expiry": "2029-06-20",
+   "note": ""
+  }
+ },
+ "committees": {
+  "audit": {
+   "company": "halden",
+   "name": "Audit committee",
+   "role": "Oversees financial reporting, internal controls and the external auditor",
+   "members": [
+    "elena",
+    "martin",
+    "helen"
+   ],
+   "chair": "elena",
+   "url": ""
+  },
+  "gov": {
+   "company": "halden",
+   "name": "Compensation and governance committee",
+   "role": "Oversees pay, board nominations, succession and governance practices",
+   "members": [
+    "helen",
+    "martin",
+    "elena"
+   ],
+   "chair": "helen",
+   "url": ""
+  }
+ },
+ "meetings": {
+  "m1": {
+   "company": "halden",
+   "body": "board",
+   "bodyName": "Board of directors",
+   "date": "2026-11-12",
+   "status": "approved",
+   "decisions": "Approved the third-quarter report and the private placement",
+   "present": [
+    "Martin Achter",
+    "Elena Marsh",
+    "Helen Tsang",
+    "Joan Pellier",
+    "Daniel Roth",
+    "Tomas Weir"
+   ],
+   "url": "",
+   "blob": "files/board-minutes.pdf",
+   "fileName": "Sample minutes.pdf"
+  },
+  "m2": {
+   "company": "halden",
+   "body": "audit",
+   "bodyName": "Audit committee",
+   "date": "2026-11-11",
+   "status": "approved",
+   "decisions": "Recommended the third-quarter report to the board",
+   "present": [
+    "Martin Achter",
+    "Elena Marsh",
+    "Helen Tsang",
+    "Daniel Roth"
+   ],
+   "url": "",
+   "blob": "files/audit-committee-minutes.pdf",
+   "fileName": "Sample minutes.pdf"
+  },
+  "m3": {
+   "company": "halden",
+   "body": "gov",
+   "bodyName": "Compensation and governance committee",
+   "date": "2026-10-20",
+   "status": "draft",
+   "decisions": "Reviewed director pay and board evaluations",
+   "present": [
+    "Martin Achter",
+    "Elena Marsh",
+    "Helen Tsang"
+   ],
+   "url": ""
+  },
+  "m4": {
+   "company": "halden",
+   "body": "board",
+   "bodyName": "Board of directors",
+   "date": "2026-12-15",
+   "status": "draft",
+   "decisions": "Reviewed the 2027 budget and the Alder Lake talks",
+   "present": [
+    "Martin Achter",
+    "Elena Marsh",
+    "Helen Tsang",
+    "Joan Pellier",
+    "Daniel Roth",
+    "Tomas Weir"
+   ],
+   "url": ""
+  }
+ }
+}
